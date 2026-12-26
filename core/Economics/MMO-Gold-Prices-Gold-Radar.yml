@@ -1,0 +1,24 @@
+---
+title: MMO Gold Prices (Gold Radar)
+homepage: https://banzhuan-data.pages.dev/en/
+category: Economics
+description: Hourly real-money trading (RMT) gold prices for 27 MMO markets — 16 Chinese games (Justice Online/Nishuihan, DNF China, JX3, Fantasy Westward Journey, WoW China, PoE2 China) plus global markets (OSRS gold, WoW Token US/EU, EVE PLEX, Albion silver, CS2, PoE divine orbs). Prices are medians of the best 20 public listings per market with 24h/7d changes and estimated gold-farming hourly wages. JSON API with no auth at https://banzhuan-data.pages.dev/api/data; open data snapshots (CC BY 4.0) at https://github.com/KEithwy1030/gold-radar-data
+version: 1.0
+keywords: mmo, gold price, rmt, game economy, osrs, wow token, eve plex, gold farming
+image:
+temporal: 2026-
+spatial:
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: hourly
+specification:
+data_quality: true
+data_dictionary: https://banzhuan-data.pages.dev/api-docs
+language: en, zh
+license: CC BY 4.0
+publisher:
+  - name: Gold Radar (金价雷达)
+    web: https://banzhuan-data.pages.dev/
+organization:
+  - name: Gold Radar (金价雷达)
+    web: https://banzhuan-data.pages.dev/
