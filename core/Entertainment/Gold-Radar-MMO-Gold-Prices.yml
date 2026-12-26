@@ -1,0 +1,23 @@
+---
+title: "Gold Radar: MMO Gold Prices"
+homepage: https://banzhuan-data.pages.dev/en/
+category: Entertainment
+description: Hourly gold price ratios and 24h/7d changes for 27 MMO games/variants (OSRS, WoW Token, EVE PLEX, Albion, CS2, Path of Exile divine rates, plus 16 Chinese titles such as DNF and Justice Online). Listing medians collected hourly, published as free no-key JSON API, history CSV and an open CC BY 4.0 dataset snapshot repo.
+keywords: mmo, gold price, game economy, osrs, wow token, eve plex, albion, cs2, path of exile, json, csv
+temporal:
+spatial: Global
+access_level: public
+copyrights: Gold Radar; aggregated dataset released under CC BY 4.0.
+accrual_periodicity: Hourly
+language: en, zh
+license: CC BY 4.0
+publisher:
+  - name: Gold Radar
+    web: https://banzhuan-data.pages.dev/
+sources:
+  - name: Latest prices JSON API (no key)
+    access_url: https://banzhuan-data.pages.dev/api/data
+  - name: Hourly history CSV
+    access_url: https://banzhuan-data.pages.dev/history.csv
+  - name: Open dataset snapshot repo (CC BY 4.0)
+    access_url: https://github.com/KEithwy1030/gold-radar-data
